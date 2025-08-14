@@ -1,0 +1,3 @@
+SELECT *
+FROM {{ ref('fact_sales') }}
+WHERE TOTAL_SALES_AMOUNT != QUANTITY * PRICE_UNIT

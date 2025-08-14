@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: dim_time
+    description: "time dimension"
+    columns:
+      - name: TIME_ID
+        description: "Unique identifier for day"
+        tests:
+          - unique
+          - not_null
+      - name: DATE_VALUE
+        description: "actual date"
+        tests:          
+          - not_null

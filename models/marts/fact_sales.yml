@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: fact_sales
+    description: "sales fact table"
+    columns:
+      - name: SALES_ID
+        description: "Unique identifier for each sale"
+        tests:
+          - not_null
+      - name: CUSTOMER_ID
+        description: "Unique identifier for each customer"
+        tests:
+          - not_null
+      - name: PRODUCT_ID
+        description: "Unique identifier for each product"
+        tests:
+          - not_null
+      - name: PAYMENT_ID
+        description: "payment id"
+        tests:
+          - not_null
+      - name: TIME_ID
+        description: "time id"
+        tests:
+          - not_null
+      - name: ORDER_DATE
+        description: "Order Date"
+        tests:          
+          - not_null
+      - name: QUANTITY
+        description: "Quantity ordered"
+        tests:          
+          - not_null
+      - name: PRICE_UNIT
+        description: "Price"
+        tests:          
+          - not_null
+      - name: TOTAL_SALES_AMOUNT
+        description: "total price"
+        tests:          
+          - not_null

@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: "customer dimension"
+    columns:
+      - name: CUSTOMER_ID
+        description: "Unique identifier for each customer"
+        tests:
+          - unique
+          - not_null
+      - name: CUSTOMER_NAME
+        description: "Customer Name"
+        tests:          
+          - not_null
